@@ -24,7 +24,7 @@ const PRODUCTS = [
     nameOr: "ପାଳଛତୁ",
     pricePerKg: 240,
     tag: "Local Favorite",
-    image: "images/paddy-straw-mushroom.svg",
+    image: "paddy-straw-mushroom.svg",
   },
   {
     id: "button-mushroom",
@@ -32,7 +32,7 @@ const PRODUCTS = [
     nameOr: "ବଟମ୍ ଛତୁ",
     pricePerKg: 200,
     tag: "Farm Fresh",
-    image: "images/button-mushroom.svg",
+    image: "button-mushroom.svg",
   },
   {
     id: "fresh-paneer",
@@ -40,7 +40,7 @@ const PRODUCTS = [
     nameOr: "ପନିର",
     pricePerKg: 360,
     tag: "Pure Dairy",
-    image: "images/fresh-paneer.svg",
+    image: "fresh-paneer.svg",
   },
   {
     id: "sweet-corn",
@@ -48,7 +48,7 @@ const PRODUCTS = [
     nameOr: "ସୁଇଟ୍ କର୍ଣ୍ଣ",
     pricePerKg: 160,
     tag: "Sweet & Tender",
-    image: "images/sweet-corn.svg",
+    image: "sweet-corn.svg",
   },
   {
     id: "baby-corn",
@@ -56,7 +56,7 @@ const PRODUCTS = [
     nameOr: "ବେବି କର୍ଣ୍ଣ",
     pricePerKg: 220,
     tag: "Crisp Raw Pack",
-    image: "images/baby-corn.svg",
+    image: "baby-corn.svg",
   },
   {
     id: "green-peas",
@@ -64,7 +64,7 @@ const PRODUCTS = [
     nameOr: "ଗ୍ରୀନ୍ ମଟର",
     pricePerKg: 140,
     tag: "Frozen Fresh",
-    image: "images/green-peas.svg",
+    image: "D:\\website\\green-peas.svg",
   },
 ];
 
