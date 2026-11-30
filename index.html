@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SRI RAM MUSHROOM CENTER | ଶ୍ରୀରାମ ଛତୁ ସେଣ୍ଟର୍ — Berhampur</title>
+  <meta
+    name="description"
+    content="Wholesale & Retail Fresh Mushrooms, Paneer & Frozen Veggies in Berhampur, Ganjam, Odisha. Hotel & Event Bulk Orders Accepted."
+  />
+
+  <!-- Google Fonts: Poppins & Noto Sans Oriya -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@400;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- jsPDF via CDN for automatic PDF invoice generation -->
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+    defer
+  ></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Top Contact Strip -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span class="top-strip-location">
+        📍 Haridakhandi Road, Near Biswakarma Temple, Berhampur, Ganjam, Odisha
+      </span>
+      <div class="top-strip-actions">
+        <a href="tel:7381487123" class="top-call-link">📞 7381487123</a>
+        <a href="tel:8128614636" class="top-call-link">📞 8128614636</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Sri Ram Mushroom Center Home">
+        <div class="brand-emblem" aria-hidden="true">🍄</div>
+        <div class="brand-text">
+          <span class="brand-en">SRI RAM MUSHROOM CENTER</span>
+          <span class="brand-or" lang="or">ଶ୍ରୀରାମ ଛତୁ ସେଣ୍ଟର୍</span>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#catalog" class="nav-link">Catalog</a>
+        <a href="#bulk-orders" class="nav-link">Bulk Orders</a>
+        <a href="#location" class="nav-link">Location</a>
+        <button
+          type="button"
+          id="headerCartBtn"
+          class="header-cart-btn"
+          aria-label="Open shopping cart"
+        >
+          <span aria-hidden="true">🛒</span>
+          <span>Cart</span>
+          <span id="headerCartBadge" class="cart-badge">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="top">
+    <section class="hero-section">
+      <div class="container hero-card">
+        <div class="hero-badges">
+          <span class="badge-wholesale">✨ Wholesale Rates Available</span>
+          <span class="badge-fresh">🌿 Farm Fresh Daily • Berhampur</span>
+        </div>
+
+        <div class="hero-headings">
+          <h1 class="hero-title-en">SRI RAM MUSHROOM CENTER</h1>
+          <p class="hero-title-or" lang="or">ଶ୍ରୀରାମ ଛତୁ ସେଣ୍ଟର୍</p>
+          <p class="hero-tagline">
+            Wholesale &amp; Retail Fresh Mushrooms, Paneer &amp; Frozen Veggies | Hotel &amp; Event Bulk Orders Accepted
+          </p>
+        </div>
+
+        <div class="hero-info-grid">
+          <div class="hero-address-box">
+            <span class="info-label">Shop Address</span>
+            <p class="info-value">
+              Haridakhandi Road, Near Biswakarma Temple, Berhampur, Ganjam, Odisha
+            </p>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="tel:7381487123" class="btn btn-call">
+              <span aria-hidden="true">📞</span> Call 7381487123
+            </a>
+            <a href="tel:8128614636" class="btn btn-call-outline">
+              <span aria-hidden="true">📞</span> Call 8128614636
+            </a>
+            <a href="#catalog" class="btn btn-green">
+              Shop Fresh Items ↓
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Raw &amp; Fresh Quality</span>
+            <h2 class="section-title">Fresh Product Catalog</h2>
+            <p class="section-subtitle">
+              Select your preferred weight (250g to 5kg), add items to your cart, and get an instant PDF bill + WhatsApp order confirmation.
+            </p>
+          </div>
+          <div class="currency-pill">
+            Prices in <strong>INR (₹)</strong> • Fresh Daily Stock
+          </div>
+        </div>
+
+        <div id="productGrid" class="product-grid" aria-live="polite">
+          <!-- Product cards are rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Hotel & Event Bulk Order Section -->
+    <section id="bulk-orders" class="bulk-section">
+      <div class="container">
+        <div class="bulk-wrapper">
+          <div class="bulk-info">
+            <span class="badge-wholesale">🎉 Special Wholesale Pricing</span>
+            <h2 class="bulk-title">
+              Hotel &amp; Event Bulk Orders
+              <span class="bulk-title-or" lang="or">(ହୋଟେଲ୍ ଓ ଭୋଜି ପାଇଁ ଅର୍ଡ଼ର)</span>
+            </h2>
+            <p class="bulk-desc">
+              Planning a Bhoji, Wedding, Reception, Party, or running a Hotel / Catering kitchen in Berhampur &amp; Ganjam? Get guaranteed morning delivery and direct wholesale rates on bulk kg orders.
+            </p>
+
+            <ul class="bulk-highlights">
+              <li>✅ Fresh Paddy Straw &amp; Button Mushrooms in bulk crates</li>
+              <li>✅ Soft, pure fresh Paneer for marriage &amp; hotel kitchens</li>
+              <li>✅ Sweet Corn, Baby Corn &amp; Frozen Green Peas (Matar)</li>
+              <li>✅ Direct WhatsApp quote &amp; same-day Berhampur dispatch</li>
+            </ul>
+
+            <div class="bulk-quick-items">
+              <span class="quick-items-label">Tap to add item to inquiry list:</span>
+              <div id="bulkQuickChips" class="quick-chips">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+          </div>
+
+          <div class="bulk-form-card">
+            <h3 class="form-card-title">Request Bulk Wholesale Quote</h3>
+            <form id="bulkOrderForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="bulkName">Your Name <span class="req">*</span></label>
+                  <input
+                    type="text"
+                    id="bulkName"
+                    name="bulkName"
+                    placeholder="e.g., Rajesh Panda"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="bulkPhone">Phone Number <span class="req">*</span></label>
+                  <input
+                    type="tel"
+                    id="bulkPhone"
+                    name="bulkPhone"
+                    placeholder="10-digit mobile number"
+                    inputmode="numeric"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="bulkDate">Event / Delivery Date <span class="req">*</span></label>
+                  <input type="date" id="bulkDate" name="bulkDate" required />
+                </div>
+                <div class="form-group">
+                  <label for="bulkEventName">Event / Hotel Name <span class="req">*</span></label>
+                  <input
+                    type="text"
+                    id="bulkEventName"
+                    name="bulkEventName"
+                    placeholder="e.g., Kalinga Palace / Marriage Bhoji"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="bulkItems">Required Items &amp; Quantities (in kg) <span class="req">*</span></label>
+                <textarea
+                  id="bulkItems"
+                  name="bulkItems"
+                  rows="4"
+                  placeholder="e.g.,&#10;- Button Mushroom: 15 kg&#10;- Fresh Paneer: 10 kg&#10;- Green Peas: 8 kg"
+                  required
+                ></textarea>
+              </div>
+
+              <p id="bulkFormError" class="form-error" role="alert" hidden></p>
+
+              <button type="submit" class="btn btn-whatsapp btn-full">
+                <span aria-hidden="true">💬</span> Send Bulk Inquiry to WhatsApp
+              </button>
+            </form>
+
+            <div id="bulkFormSuccess" class="bulk-success" hidden>
+              <p>
+                <strong>Inquiry Ready!</strong> WhatsApp has been opened with your bulk order details.
+              </p>
+              <a
+                id="bulkWaFallbackLink"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-green btn-sm"
+              >
+                Open WhatsApp Message
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="location" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h2 class="footer-title">SRI RAM MUSHROOM CENTER</h2>
+        <p class="footer-title-or" lang="or">ଶ୍ରୀରାମ ଛତୁ ସେଣ୍ଟର୍</p>
+        <p class="footer-tagline">
+          Wholesale &amp; Retail Fresh Mushrooms, Paneer &amp; Frozen Veggies | Hotel &amp; Event Bulk Orders Accepted
+        </p>
+      </div>
+
+      <div class="footer-block">
+        <h3>Shop Address</h3>
+        <p>
+          Haridakhandi Road, Near Biswakarma Temple,<br />
+          Berhampur, Ganjam, Odisha
+        </p>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Haridakhandi+Road,+Near+Biswakarma+Temple,+Berhampur,+Ganjam"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-map-link"
+        >
+          📍 View on Google Maps →
+        </a>
+      </div>
+
+      <div class="footer-block">
+        <h3>Order &amp; Contact Numbers</h3>
+        <ul class="footer-phones">
+          <li>
+            <a href="tel:7381487123">📞 +91 7381487123 (Call / WhatsApp)</a>
+          </li>
+          <li>
+            <a href="tel:8128614636">📞 +91 8128614636 (Call)</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 SRI RAM MUSHROOM CENTER, Berhampur. All rights reserved.</span>
+        <span>Freshness Guaranteed • Wholesale &amp; Retail</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Cart Bar -->
+  <div id="floatingCartBar" class="floating-cart-bar" hidden>
+    <div class="container floating-cart-inner">
+      <button
+        type="button"
+        id="floatingCartTrigger"
+        class="floating-cart-summary"
+        aria-label="Open checkout modal"
+      >
+        <div class="floating-cart-count">
+          <span class="cart-icon" aria-hidden="true">🛒</span>
+          <div>
+            <strong id="floatingItemCount">0 Items</strong>
+            <span class="floating-cart-sub">Tap to review cart</span>
+          </div>
+        </div>
+        <div class="floating-cart-right">
+          <span id="floatingGrandTotal" class="floating-total">₹0</span>
+          <span class="floating-cta">Checkout →</span>
+        </div>
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Checkout & PDF Bill Modal -->
+  <div
+    id="checkoutModal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="checkoutModalTitle"
+    hidden
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h2 id="checkoutModalTitle" class="modal-title">Your Order &amp; Checkout</h2>
+          <p class="modal-subtitle">SRI RAM MUSHROOM CENTER • Instant PDF Bill &amp; WhatsApp Order</p>
+        </div>
+        <button
+          type="button"
+          id="closeModalBtn"
+          class="modal-close-btn"
+          aria-label="Close checkout modal"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Active Cart & Form State -->
+      <div id="checkoutFormView" class="modal-body">
+        <div id="emptyCartState" class="empty-cart-state" hidden>
+          <p>Your cart is currently empty. Add fresh mushrooms, paneer, or veggies to place an order.</p>
+          <button type="button" id="browseProductsBtn" class="btn btn-green">
+            Browse Products
+          </button>
+        </div>
+
+        <div id="cartContentWrapper">
+          <div class="cart-items-section">
+            <div class="cart-section-head">
+              <h3>Selected Items</h3>
+              <button type="button" id="clearCartBtn" class="text-link-danger">Clear Cart</button>
+            </div>
+            <ul id="cartItemsList" class="cart-items-list">
+              <!-- Rendered dynamically by app.js -->
+            </ul>
+            <div class="cart-total-row">
+              <span>Grand Total</span>
+              <strong id="modalGrandTotal">₹0</strong>
+            </div>
+          </div>
+
+          <form id="checkoutForm" class="checkout-form" novalidate>
+            <h3>Customer Details</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="customerName">Customer Name <span class="req">*</span></label>
+                <input
+                  type="text"
+                  id="customerName"
+                  name="customerName"
+                  placeholder="Enter your full name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="customerPhone">Customer Phone Number <span class="req">*</span></label>
+                <input
+                  type="tel"
+                  id="customerPhone"
+                  name="customerPhone"
+                  placeholder="10-digit mobile number"
+                  inputmode="numeric"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <span class="field-label">Order Option <span class="req">*</span></span>
+              <div class="delivery-toggle">
+                <label class="toggle-option">
+                  <input type="radio" name="deliveryMode" value="Delivery" checked />
+                  <span>🚚 Home Delivery</span>
+                </label>
+                <label class="toggle-option">
+                  <input type="radio" name="deliveryMode" value="Pickup" />
+                  <span>🏪 Shop Pickup (Haridakhandi Rd)</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group" id="addressFieldGroup">
+              <label for="customerAddress">
+                Delivery Address <span id="addressReqStar" class="req">*</span>
+              </label>
+              <textarea
+                id="customerAddress"
+                name="customerAddress"
+                rows="2"
+                placeholder="House / Street / Landmark in Berhampur"
+                required
+              ></textarea>
+            </div>
+
+            <p id="checkoutError" class="form-error" role="alert" hidden></p>
+
+            <button type="submit" id="placeOrderBtn" class="btn btn-red btn-full btn-lg">
+              📄 Place Order &amp; Download Bill
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Order Confirmation State -->
+      <div id="checkoutSuccessView" class="modal-body confirmation-view" hidden>
+        <div class="confirmation-icon" aria-hidden="true">✅</div>
+        <h3 class="confirmation-heading">Order Bill Ready!</h3>
+        <p class="confirmation-message">
+          Your PDF bill has been downloaded! Please tap Send in WhatsApp to confirm your order.
+        </p>
+
+        <div class="order-summary-pill">
+          <div>
+            <span class="summary-label">Order ID</span>
+            <strong id="confirmOrderId">SRMC-2026-0000</strong>
+          </div>
+          <div>
+            <span class="summary-label">Grand Total</span>
+            <strong id="confirmGrandTotal">₹0</strong>
+          </div>
+        </div>
+
+        <div class="bill-preview-box">
+          <div class="bill-preview-title">WhatsApp Bill Preview</div>
+          <pre id="whatsappBillPreview" class="bill-preview-text"></pre>
+        </div>
+
+        <div class="confirmation-actions">
+          <a
+            id="whatsappConfirmLink"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp btn-full"
+          >
+            💬 Open WhatsApp &amp; Send Order
+          </a>
+          <div class="confirmation-secondary-actions">
+            <button type="button" id="redownloadPdfBtn" class="btn btn-call-outline">
+              📄 Download PDF Again
+            </button>
+            <button type="button" id="newOrderBtn" class="btn btn-green">
+              Start New Order
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
