@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-label="Fresh Paneer">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ed" />
+      <stop offset="100%" stop-color="#dcfce7" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" rx="18" fill="url(#bg3)" />
+  <!-- Serving leaf / plate -->
+  <ellipse cx="200" cy="192" rx="135" ry="24" fill="#15803d" opacity="0.88" />
+  <ellipse cx="200" cy="189" rx="122" ry="18" fill="#22c55e" opacity="0.45" />
+  <!-- Main Paneer Block -->
+  <polygon points="120,104 235,84 265,104 150,124" fill="#ffffff" stroke="#e7e5e4" stroke-width="2" />
+  <polygon points="120,104 150,124 150,174 120,154" fill="#f5f5f4" stroke="#e7e5e4" stroke-width="2" />
+  <polygon points="150,124 265,104 265,154 150,174" fill="#fefce8" stroke="#e7e5e4" stroke-width="2" />
+  <!-- Cut Paneer Cubes -->
+  <g transform="translate(248, 128)">
+    <polygon points="0,12 26,4 42,14 16,22" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.8" />
+    <polygon points="0,12 16,22 16,44 0,34" fill="#f5f5f4" stroke="#e7e5e4" stroke-width="1.8" />
+    <polygon points="16,22 42,14 42,36 16,44" fill="#fef9c3" stroke="#e7e5e4" stroke-width="1.8" />
+  </g>
+  <g transform="translate(96, 138)">
+    <polygon points="0,10 22,4 36,12 14,18" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.8" />
+    <polygon points="0,10 14,18 14,36 0,28" fill="#f5f5f4" stroke="#e7e5e4" stroke-width="1.8" />
+    <polygon points="14,18 36,12 36,30 14,36" fill="#fef9c3" stroke="#e7e5e4" stroke-width="1.8" />
+  </g>
+  <text x="200" y="232" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#14532d">SOFT PURE FRESH PANEER</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-label="Green Peas Matar">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dcfce7" />
+      <stop offset="100%" stop-color="#f0fdf4" />
+    </linearGradient>
+    <radialGradient id="pea" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#86efac" />
+      <stop offset="60%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#15803d" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="250" rx="18" fill="url(#bg6)" />
+  <ellipse cx="200" cy="195" rx="125" ry="20" fill="#bbf7d0" />
+  <!-- Pea Pod -->
+  <path d="M88 122 C135 72, 245 64, 308 106 C272 154, 152 162, 88 122 Z" fill="#16a34a" stroke="#14532d" stroke-width="2.5" />
+  <!-- Peas inside pod -->
+  <circle cx="142" cy="118" r="17" fill="url(#pea)" />
+  <circle cx="182" cy="113" r="18" fill="url(#pea)" />
+  <circle cx="222" cy="111" r="18" fill="url(#pea)" />
+  <circle cx="260" cy="112" r="16" fill="url(#pea)" />
+  <!-- Loose fresh peas -->
+  <circle cx="132" cy="172" r="16" fill="url(#pea)" />
+  <circle cx="168" cy="180" r="17" fill="url(#pea)" />
+  <circle cx="206" cy="174" r="16" fill="url(#pea)" />
+  <circle cx="242" cy="180" r="15" fill="url(#pea)" />
+  <circle cx="274" cy="170" r="14" fill="url(#pea)" />
+  <text x="200" y="232" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#14532d">FRESH GREEN PEAS / MATAR</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-label="Baby Corn">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4" />
+      <stop offset="100%" stop-color="#fef3c7" />
+    </linearGradient>
+    <linearGradient id="baby" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="100%" stop-color="#facc15" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" rx="18" fill="url(#bg5)" />
+  <ellipse cx="200" cy="198" rx="125" ry="18" fill="#dcfce7" />
+  <!-- Three crisp baby corns -->
+  <g transform="rotate(-14 140 130)">
+    <path d="M128 68 C132 54, 144 54, 148 68 L156 178 C156 188, 120 188, 120 178 Z" fill="url(#baby)" stroke="#ca8a04" stroke-width="2" />
+    <path d="M127 95 H149 M125 115 H151 M124 135 H152 M123 155 H153" stroke="#ca8a04" stroke-width="1.6" opacity="0.5" />
+  </g>
+  <g transform="rotate(2 200 124)">
+    <path d="M188 58 C192 44, 208 44, 212 58 L220 180 C220 190, 180 190, 180 180 Z" fill="url(#baby)" stroke="#ca8a04" stroke-width="2" />
+    <path d="M187 86 H213 M185 106 H215 M184 126 H216 M183 146 H217 M182 166 H218" stroke="#ca8a04" stroke-width="1.6" opacity="0.5" />
+  </g>
+  <g transform="rotate(16 260 132)">
+    <path d="M248 68 C252 54, 264 54, 268 68 L276 178 C276 188, 240 188, 240 178 Z" fill="url(#baby)" stroke="#ca8a04" stroke-width="2" />
+    <path d="M247 95 H269 M245 115 H271 M244 135 H272 M243 155 H273" stroke="#ca8a04" stroke-width="1.6" opacity="0.5" />
+  </g>
+  <text x="200" y="232" text-anchor="middle" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#166534">TENDER RAW BABY CORN</text>
+</svg>
